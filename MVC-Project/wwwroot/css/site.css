@@ -37,3 +37,16 @@ body {
 .profile-page .footer {
     color: whitesmoke !important;
 }
+
+.trisha-page {
+    background-color: #001b85;
+    color: #58cdfa;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 22px;
+    color: whitesmoke !important;
+}
+
+.trisha-page .footer {
+    color: whitesmoke !important;
+}
