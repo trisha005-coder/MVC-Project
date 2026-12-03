@@ -7,7 +7,7 @@ namespace MVC_Project.Controllers;
 
 public class JProfileController : Controller
 {
-    public IActionResult Index()
+    public IActionResult JoProfile()
     {
         var JoannaProfile = new JProfileData().GetProfile();
         
