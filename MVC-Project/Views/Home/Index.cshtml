@@ -1,21 +1,19 @@
 ﻿@{
-    ViewData["Title"] = "Trisha's Profile";
-}
-
-@section Styles{
-    <link rel="stylesheet" href="~/wwwroot/css/Index.css" />
+    ViewData["Title"] = "Home Page";
+    ViewData["BodyClass"] = "trisha-page";
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome to my profile!</h1>
-    <p>You will see my profile and future works on this webpage.</p>
+    <h1 class="display-4">"Welcome to Joanna and Trisha's profiles!"</h1>
+    <p>You will see both their profiles and future works on this website.</p>
 </div>
 <div class="text-left">
     <h2>What can you expect from this site?</h2>
-    <p>This site will showcase my blogs in my life, as well as my latest projects. So stay tuned!</p>
+    <p>"This site will showcase my blogs in my life, as well as my latest projects. So stay tuned!" - Trisha</p>
+    <p>"Along with Trisha's, You'll also see a few of my past works too! So thank you for joining us!" - Joanna</p>
     <hr />
-    <h3>My First Experience</h3>
-    <p>Designing your own website can be difficult at first, but you will easily get it one by one if you know the concepts.</p>
+    <h3>Trisha's Experience</h3>
+    <p>"Designing your own website can be difficult at first, but you will easily get it one by one if you know the concepts." - Trisha</p>
 </div>
 <div class="blog-card">
     <div class="blog-image-wrapper">
@@ -26,6 +24,17 @@
         <h4 class="blog-title">Trying to Make My First Calculator</h4>
         <p>I have dreams making a simple project but I always hesitate whether it will go or not. So, I tried building a Python calculator and fortunately, it worked.</p>
         <p>I will try more but first, this is the calculator with exponent operation.</p>
+    </div>
+</div>
+<div class="text-left">
+    <hr />
+    <h3>Joanna's Experience</h3>
+    <p>"I love creating my own profile! I'm wishing for more open-ended activities like this." - Joanna</p>
+</div>
+<div class="blog-card">
+    <div class="blog-information">
+        <h4 class="blog-title">Check out our profiles!</h4>
+        <p>Click on the Trisha tab if you want to see her profile or click on the Joanna tab if you want to see mine!</p>
     </div>
 </div>
 
@@ -67,21 +76,4 @@
     color: #fadcdc;
 }
 
-body {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    min-height: 100px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 16px;
-    line-height: 22px;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    color: #58cdfa;
-    background-color: #001b85;
-    overflow-x: hidden;
-    text-rendering: optimizeLegibility;
-}
 </style>

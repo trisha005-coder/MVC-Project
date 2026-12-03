@@ -18,7 +18,7 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+  margin-bottom: 40px;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -28,4 +28,25 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+.profile-page {
+    background-color: #2d2030;
+}
+
+.profile-page .footer {
+    color: whitesmoke !important;
+}
+
+.trisha-page {
+    background-color: #001b85;
+    color: #58cdfa;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 22px;
+    color: whitesmoke !important;
+}
+
+.trisha-page .footer {
+    color: whitesmoke !important;
 }
